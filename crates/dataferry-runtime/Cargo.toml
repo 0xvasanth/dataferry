@@ -43,7 +43,7 @@ dataferry-core = { workspace = true, features = ["testkit"] }
 # A3's sink, for the chaos run through the real Postgres sink.
 dataferry-connector-postgres.workspace = true
 dataferry-state = { workspace = true, features = ["postgres", "testkit"] }
-deadpool-postgres = "0.14"
+deadpool-postgres = "0.15"
 peak_alloc = "0.3"
 tempfile = "3"
 tokio = { workspace = true, features = ["process", "test-util"] }
