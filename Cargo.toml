@@ -57,7 +57,7 @@ datafusion-physical-expr = { version = "55.2.0", default-features = false }
 datafusion-sql = { version = "55.2.0", default-features = false, features = ["unicode_expressions"] }
 
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
-testcontainers-modules = { version = "0.15", features = ["postgres", "mongo"] }
+testcontainers-modules = { version = "0.16", features = ["postgres", "mongo"] }
 
 [workspace.lints.rust]
 unsafe_code = "forbid"

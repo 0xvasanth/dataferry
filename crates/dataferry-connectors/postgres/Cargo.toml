@@ -24,7 +24,7 @@ arrow-buffer = "59"
 arrow-schema = "59"
 async-trait = "0.1"
 bytes = "1"
-deadpool-postgres = { version = "0.14", default-features = false, features = ["rt_tokio_1"] }
+deadpool-postgres = { version = "0.15", default-features = false, features = ["rt_tokio_1"] }
 futures = "0.3"
 postgres-protocol = "0.6"
 schemars = "1"
